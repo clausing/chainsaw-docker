@@ -3,6 +3,12 @@
 <!-- markdownlint-disable MD033 -->
 This file will be used to document notable changes
 
+## 2026-12-23
+
+### Changed
+
+- Update to chainsaw 2.18.2 (same rules)
+
 ## 2026-11-30
 
 ### Changed
